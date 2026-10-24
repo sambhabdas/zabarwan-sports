@@ -372,14 +372,12 @@ include 'includes/header.php';
                 <!-- English Willow Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-left" data-aos-delay="100" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-zabarwan-blue/10 to-blue-100 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-zabarwan-blue to-blue-600 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-trophy text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/english-willow.jpg" alt="English willow cricket bats" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 15+ Products
                             </span>
                         </div>
@@ -422,14 +420,12 @@ include 'includes/header.php';
                 <!-- Kashmir Willow Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-left" data-aos-delay="200" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-zabarwan-green/10 to-green-100 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-zabarwan-green to-green-600 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-mountain text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/kashmir-willow.jpg" alt="Kashmir willow cricket bats on grass" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 25+ Products
                             </span>
                         </div>
@@ -472,14 +468,12 @@ include 'includes/header.php';
                 <!-- Tennis Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-left" data-aos-delay="300" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-zabarwan-orange/10 to-orange-100 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-zabarwan-orange to-orange-600 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-baseball-ball text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/tennis-bats.jpg" alt="Tennis cricket bat on a playing field" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 20+ Products
                             </span>
                         </div>
@@ -522,14 +516,12 @@ include 'includes/header.php';
                 <!-- Poplar Willow Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-right" data-aos-delay="100" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-zabarwan-purple/10 to-purple-100 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-zabarwan-purple to-purple-600 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-tree text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/poplar-willow.jpg" alt="Poplar willow cricket bat faces" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 12+ Products
                             </span>
                         </div>
@@ -572,14 +564,12 @@ include 'includes/header.php';
                 <!-- Junior/Kids Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-right" data-aos-delay="200" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-pink-100 to-pink-200 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-pink-500 to-pink-600 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-child text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/junior-bats.jpg" alt="Lightweight junior cricket bat" class="h-full w-full object-cover object-[center_22%] transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 18+ Products
                             </span>
                         </div>
@@ -622,14 +612,12 @@ include 'includes/header.php';
                 <!-- Custom/Signature Bats -->
                 <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group cursor-pointer hover:-translate-y-2" data-aos="flip-right" data-aos-delay="300" data-aos-duration="800">
                     <!-- Category Image -->
-                    <div class="relative h-48 bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden">
-                        <div class="absolute inset-0 bg-gradient-to-br from-gray-600 to-gray-800 opacity-90"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-signature text-white text-6xl group-hover:scale-110 transition-transform duration-300"></i>
-                        </div>
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="./assets/images/categories/custom-bats.jpg" alt="Custom drilled cricket bat" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105">
+                        <div class="pointer-events-none absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-black/50 to-transparent"></div>
                         <!-- Category Badge -->
                         <div class="absolute top-4 right-4">
-                            <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            <span class="bg-black/50 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
                                 8+ Products
                             </span>
                         </div>
@@ -880,23 +868,65 @@ include 'includes/header.php';
     </section>
 
     <!-- Newsletter Section -->
-    <section class="py-20 bg-gradient-to-r from-zabarwan-blue to-zabarwan-purple">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="text-4xl md:text-5xl font-semibold text-white mb-4 font-montserrat" data-aos="fade-up" data-aos-duration="800">
-                Stay Updated
-            </h2>
-            <p class="text-xl text-white/90 mb-8 font-roboto" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
-                Get promotions, new products, and sales directly to your inbox
-            </p>
-            <div class="flex flex-col sm:flex-row max-w-md mx-auto gap-4" data-aos="fade-up" data-aos-delay="400" data-aos-duration="800">
-                <input 
-                    type="email" 
-                    placeholder="Enter your email" 
-                    class="flex-1 px-6 py-4 rounded-full text-gray-900 placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white"
-                >
-                <button class="bg-white text-zabarwan-blue hover:bg-gray-100 px-8 py-4 rounded-full font-medium transition-colors duration-200">
-                    Subscribe
-                </button>
+    <section class="bg-gray-50 py-16 sm:py-20" aria-labelledby="newsletter-heading">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative overflow-hidden rounded-3xl bg-zabarwan-blue text-white shadow-xl">
+                <div class="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-white/10"></div>
+                <div class="pointer-events-none absolute -bottom-16 -left-12 h-48 w-48 rounded-full bg-white/5"></div>
+
+                <div class="relative grid gap-10 px-6 py-12 sm:px-10 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-14 lg:py-16">
+                    <div>
+                        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-blue-100">Newsletter</p>
+                        <h2 id="newsletter-heading" class="font-montserrat text-3xl font-semibold sm:text-4xl">
+                            Stay Updated
+                        </h2>
+                        <p class="mt-3 max-w-md font-roboto text-base leading-relaxed text-blue-50 sm:text-lg">
+                            New bats, restocks, and sales. One short email, only when there is something worth opening.
+                        </p>
+                        <ul class="mt-6 space-y-3 text-sm text-blue-50">
+                            <li class="flex items-center gap-3">
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15">
+                                    <i class="fas fa-tag text-xs"></i>
+                                </span>
+                                Early notice of discounts
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15">
+                                    <i class="fas fa-box-open text-xs"></i>
+                                </span>
+                                First look at new arrivals
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15">
+                                    <i class="fas fa-shield-alt text-xs"></i>
+                                </span>
+                                No spam, unsubscribe anytime
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <label for="newsletter-email" class="mb-2 block text-sm font-medium text-blue-50">Email address</label>
+                        <div class="flex flex-col gap-3 sm:flex-row">
+                            <input
+                                id="newsletter-email"
+                                type="email"
+                                name="email"
+                                autocomplete="email"
+                                inputmode="email"
+                                placeholder="you@email.com"
+                                aria-describedby="newsletter-note"
+                                class="min-w-0 flex-1 rounded-full border border-transparent bg-white px-5 py-3.5 text-gray-900 placeholder-gray-400 shadow-sm focus:outline-none focus:ring-2 focus:ring-white"
+                            >
+                            <button type="button" class="shrink-0 rounded-full bg-gray-900 px-7 py-3.5 font-semibold text-white transition-colors duration-200 hover:bg-gray-800 disabled:cursor-not-allowed disabled:opacity-70">
+                                Subscribe
+                            </button>
+                        </div>
+                        <p id="newsletter-note" class="mt-3 text-xs leading-relaxed text-blue-100">
+                            Join the list for product news and offers. We never share your email.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>

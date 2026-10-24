@@ -51,7 +51,7 @@
 
 <body class="bg-gray-50 text-gray-900 font-poppins">
     <!-- Animated Promotional Banner -->
-    <div class="bg-gradient-to-r from-zabarwan-blue to-zabarwan-purple text-white text-center py-3 px-4 relative">
+    <div class="bg-zabarwan-blue text-white text-center py-3 px-4 relative">
         <div class="flex items-center justify-center text-sm">
             <span id="typewriter" class="font-medium min-h-[20px] flex items-center">
                 <span id="typewriter-text"></span>
@@ -167,7 +167,7 @@
                         <div class="w-px h-8 bg-gray-200"></div>
                         
                         <!-- Cart Button -->
-                        <button class="group relative bg-gradient-to-r from-zabarwan-blue to-zabarwan-purple hover:from-blue-600 hover:to-purple-600 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg flex items-center space-x-2 min-w-[120px] justify-center btn-gradient-hover">
+                        <button class="group relative bg-zabarwan-blue hover:bg-blue-700 text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:scale-105 hover:shadow-lg flex items-center space-x-2 min-w-[120px] justify-center">
                             <div class="relative">
                                 <i class="fas fa-shopping-cart text-lg"></i>
                                 <span class="absolute -top-2 -right-3 bg-zabarwan-orange text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold shadow-lg cart-badge">0</span>
